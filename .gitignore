@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# C/C++ header files
+*.h
+
+# Local tool state
+state/
