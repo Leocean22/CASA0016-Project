@@ -1,0 +1,1 @@
+This folder contains the 3D models of the project's enclosure components.
