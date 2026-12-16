@@ -4,6 +4,7 @@
 
 # C/C++ header files
 *.h
+!hardware&software_prototyping/demo_mode/wifi_secrets.example.h
 
 # Local tool state
 state/

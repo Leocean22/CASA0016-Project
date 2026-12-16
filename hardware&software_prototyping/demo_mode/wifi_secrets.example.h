@@ -1,0 +1,14 @@
+
+#ifndef WIFI_SECRETS_H
+#define WIFI_SECRETS_H
+
+// Primary WiFi
+#define WIFI_SSID      "YOUR_PRIMARY_WIFI_NAME"
+#define WIFI_PASSWORD  "YOUR_PRIMARY_WIFI_PASSWORD"
+
+// Backup WiFi
+#define WIFI_SSID_2      "YOUR_BACKUP_WIFI_NAME"
+#define WIFI_PASSWORD_2  "YOUR_BACKUP_WIFI_PASSWORD"
+
+#endif
+ 
